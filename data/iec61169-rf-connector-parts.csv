@@ -1,0 +1,52 @@
+part,connector_series,impedance,coupling,frequency_in_the_part,latest_edition
+IEC 61169-2,Type 9.52,,,3 GHz,2007
+IEC 61169-4,7-16,50 Ω,Screw,,2008
+IEC 61169-8,BNC,50 Ω,Bayonet,,2007
+IEC 61169-10,SMB,50 Ω,Snap-on,4 GHz,2024
+IEC 61169-11,4.1-9.5,50 Ω,Screw,14 GHz,2017
+IEC 61169-14,3.5/12,75 Ω,Screw,12 GHz,2010
+IEC 61169-15,SMA,50 Ω,"Screw, 1/4-36 UNS",,2021
+IEC 61169-16,N,50 Ω; 75 Ω in an informative annex,"Screw, 5/8-24 UNEF",,2006
+IEC 61169-17,TNC,50 Ω,"Screw, 7/16-28 UNEF",11 GHz,2022
+IEC 61169-18,SSMA,50 Ω,"Screw, 10-36 UNS",35 GHz,2011
+IEC 61169-19,SSMB,50 Ω,Snap-on,3 GHz,2011
+IEC 61169-21,SC,50 Ω,Screw,11 GHz,2022
+IEC 61169-23,3.5 mm,50 Ω,"Screw, 1/4-36",34 GHz,2025
+IEC 61169-24,F,75 Ω,Screw,3 GHz,2019
+IEC 61169-26,TNCA,50 Ω,Screw,18 GHz,2013
+IEC 61169-29,1.0/2.3,"50 Ω, for 50 Ω and 75 Ω systems","Screw, snap-on, push-pull or slide-in versions",,2005
+IEC 61169-31,1.0 mm,50 Ω,Screw,110 GHz,1999
+IEC 61169-32,1.85 mm,50 Ω,Screw,65 GHz,1999
+IEC 61169-33,BMA,50 Ω,Blind-mate,,1996
+IEC 61169-35,2.92 mm,50 Ω,"Screw, 1/4-36",40 GHz,2011
+IEC 61169-36,MCX,50 Ω,Snap-on,,1996
+IEC 61169-37,STWX8,,"Push-pull, self-locking",,2007
+IEC 61169-38,TMA,50 Ω,"Slide-in, rack and panel",6 GHz,2008
+IEC 61169-39,CQM,,Quick-lock,,2009
+IEC 61169-40,2.4 mm,50 Ω,Screw,50 GHz,2010
+IEC 61169-41,CQA,,Quick-lock,,2011
+IEC 61169-42,CQN,50 Ω,,11 GHz,2013
+IEC 61169-43,RBMA,50 Ω,,12.4 GHz,2013
+IEC 61169-44,SMP,50 Ω,Push-on,40 GHz,2012
+IEC 61169-45,SQMA,50 Ω,Quick-lock,18 GHz,2014
+IEC 61169-47,F-Quick,75 Ω,Clamp,,2015
+IEC 61169-48,BMP,50 Ω,Blind-mate,6 GHz,2014
+IEC 61169-49,SMAA,50 Ω,Screw,27 GHz,2014
+IEC 61169-50,QMA,50 Ω,Quick-lock,6 GHz,2014
+IEC 61169-51,QLI,50 Ω,,6 GHz,2015
+IEC 61169-52,MMCX,50 Ω,Snap-on,6 GHz,2015
+IEC 61169-53,S7-16,50 Ω,Screw,,2015
+IEC 61169-54,4.3-10,50 Ω,"Screw, hand-screw or quick-lock versions",6 GHz,"2021, amended 2026"
+IEC 61169-58,SBMA,50 Ω,Blind-mate,28 GHz,2016
+IEC 61169-60,SMPM,50 Ω,Push-on,65 GHz,2021
+IEC 61169-61,Q4.1-9.5,50 Ω,Quick-lock,8.5 GHz,2020
+IEC 61169-63,75 Ω BNC,75 Ω,Bayonet,,2020
+IEC 61169-64,0.8 mm,50 Ω,Screw,145 GHz,2025
+IEC 61169-65,1.35 mm,50 Ω,Screw,90 GHz,2021
+IEC 61169-66,2.2-5,50 Ω,Quick-lock or screw,6 GHz,2021
+IEC 61169-67,TRL triaxial,,Screw,,2022
+IEC 61169-68,TRK triaxial,,Bayonet,,2022
+IEC 61169-69,SMP3,50 Ω,Push-on,65 GHz,2024
+IEC 61169-70,HD-BNC,75 Ω,,18 GHz,2024
+IEC 61169-71,NEX10,50 Ω,,,2022
+IEC 61169-74,HN,50 Ω,Screw,6 GHz,2025
