@@ -1,0 +1,44 @@
+standard,region_scope,thermocouple_type,grades,positive_core,negative_core,sheath,note
+IEC 60584-3,International / Europe (also JIS C 1610 Class 1),K,"KX, KCA, KCB",Green,White,Green,
+IEC 60584-3,International / Europe (also JIS C 1610 Class 1),J,JX,Black,White,Black,
+IEC 60584-3,International / Europe (also JIS C 1610 Class 1),T,TX,Brown,White,Brown,
+IEC 60584-3,International / Europe (also JIS C 1610 Class 1),E,EX,Violet,White,Violet,
+IEC 60584-3,International / Europe (also JIS C 1610 Class 1),N,"NX, NC",Pink,White,Pink,
+IEC 60584-3,International / Europe (also JIS C 1610 Class 1),"R, S","RCA, RCB, SCA, SCB",Orange,White,Orange,
+IEC 60584-3,International / Europe (also JIS C 1610 Class 1),B,BC,Grey,White,Grey,
+IEC 60584-3,International / Europe (also JIS C 1610 Class 1),Any (intrinsically safe),All,Type colour,White,Blue,Intrinsically safe circuits use blue outer sheath
+ANSI MC96.1,United States,K,KX,Yellow,Red,Yellow,Negative wire is red in ANSI MC96.1
+ANSI MC96.1,United States,J,JX,White,Red,Black,
+ANSI MC96.1,United States,T,TX,Blue,Red,Blue,
+ANSI MC96.1,United States,E,EX,Purple,Red,Purple,
+ANSI MC96.1,United States,N,NX,Orange,Red,Orange,From published US charts (not in 1982 table)
+ANSI MC96.1,United States,"R, S",SX,Black,Red,Green,
+ANSI MC96.1,United States,B,BX,Grey,Red,Grey,Copper conductors generally used for reference junctions up to 100 °C
+GB/T 4989,China (GB/T 4989-2013),K,KX,Red,Black,Black / Grey / Yellow (by service & accuracy); Blue (IS),
+GB/T 4989,China (GB/T 4989-2013),K,"KCA, KCB",Red,Blue,Black / Grey / Yellow (by service & accuracy); Blue (IS),
+GB/T 4989,China (GB/T 4989-2013),J,JX,Red,Purple,Black / Grey / Yellow (by service & accuracy); Blue (IS),
+GB/T 4989,China (GB/T 4989-2013),T,TX,Red,White,Black / Grey / Yellow (by service & accuracy); Blue (IS),
+GB/T 4989,China (GB/T 4989-2013),E,EX,Red,Brown,Black / Grey / Yellow (by service & accuracy); Blue (IS),
+GB/T 4989,China (GB/T 4989-2013),N,"NX, NC",Red,Grey,Black / Grey / Yellow (by service & accuracy); Blue (IS),
+GB/T 4989,China (GB/T 4989-2013),"R, S","RC, SC",Red,Green,Black / Grey / Yellow (by service & accuracy); Blue (IS),
+JIS C 1610 Class 2,Japan (legacy code; Class 1 uses IEC),K,"KX, KCA, KCB",Red,White,Blue,
+JIS C 1610 Class 2,Japan (legacy code; Class 1 uses IEC),J,JX,Red,White,Yellow,
+JIS C 1610 Class 2,Japan (legacy code; Class 1 uses IEC),T,TX,Red,White,Brown,
+JIS C 1610 Class 2,Japan (legacy code; Class 1 uses IEC),E,EX,Red,White,Purple,
+JIS C 1610 Class 2,Japan (legacy code; Class 1 uses IEC),"R, S","RCA, SCA",Red,White,Black,
+JIS C 1610 Class 2,Japan (legacy code; Class 1 uses IEC),B,BC,Red,,Grey,Published charts disagree on negative core (grey or brown)
+DIN 43714,Germany (legacy; replaced by DIN EN 60584-3),K,,Red,Green,Green,
+DIN 43714,Germany (legacy; replaced by DIN EN 60584-3),L (Fe-CuNi),,Red,Blue,Blue,Shown against J on some legacy charts
+DIN 43714,Germany (legacy; replaced by DIN EN 60584-3),U (Cu-CuNi),,Red,Brown,Brown,Shown against T on some legacy charts
+DIN 43714,Germany (legacy; replaced by DIN EN 60584-3),"R, S",,Red,White,White,
+DIN 43714,Germany (legacy; replaced by DIN EN 60584-3),E,,Red,,,Published charts disagree on negative/sheath colours
+BS 1843,United Kingdom (withdrawn 1993; now BS EN 60584-3),K,KX,Brown,Blue,Red,
+BS 1843,United Kingdom (withdrawn 1993; now BS EN 60584-3),J,,Yellow,Blue,Black,
+BS 1843,United Kingdom (withdrawn 1993; now BS EN 60584-3),T,,White,Blue,Blue,
+BS 1843,United Kingdom (withdrawn 1993; now BS EN 60584-3),E,,Brown,Blue,Brown,
+BS 1843,United Kingdom (withdrawn 1993; now BS EN 60584-3),"R, S",,White,Blue,Green,
+NF C 42-324 (pre-1993),France (legacy; now NF EN 60584-3),K,KX,Yellow,Violet,,Legacy charts vary on sheath colour (violet or yellow)
+NF C 42-324 (pre-1993),France (legacy; now NF EN 60584-3),J,,Yellow,Black,Black,
+NF C 42-324 (pre-1993),France (legacy; now NF EN 60584-3),T,,Yellow,Blue,Blue,
+NF C 42-324 (pre-1993),France (legacy; now NF EN 60584-3),"R, S",,Yellow,Green,Green,
+NF C 42-324 (pre-1993),France (legacy; now NF EN 60584-3),E,,Yellow,,,Legacy charts disagree on negative/sheath colours
