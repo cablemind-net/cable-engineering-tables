@@ -1,0 +1,227 @@
+{
+  "title": "Standard rectangular waveguide sizes, IEC 60153-2 designations, TE10 cutoff and operating bands (WR-284 to WR-10)",
+  "source": "EIA WR designations, IEC 60153-2 R-numbers, and TE10 cutoff calculated as c / (2a) with c = 299.792458 mm·GHz.",
+  "notes": [
+    "Recommended operating band spans single-mode TE10 propagation above cutoff and below the TE20/TE01 higher-order modes.",
+    "Not every waveguide size carries a commonly agreed IEEE band letter (shown as null)."
+  ],
+  "maintainer": "CABLEMIND (https://cablemind.net/guides/how-to-choose-waveguide-to-coax-adapters/)",
+  "rows": [
+    {
+      "wr_size": "WR-284",
+      "iec_60153_2": "R32",
+      "inside_width_mm": 72.14,
+      "inside_height_mm": 34.04,
+      "te10_cutoff_ghz": 2.08,
+      "recommended_band_ghz": {
+        "min": 2.6,
+        "max": 3.95
+      },
+      "common_band_letter": "S"
+    },
+    {
+      "wr_size": "WR-229",
+      "iec_60153_2": "R40",
+      "inside_width_mm": 58.17,
+      "inside_height_mm": 29.08,
+      "te10_cutoff_ghz": 2.58,
+      "recommended_band_ghz": {
+        "min": 3.3,
+        "max": 4.9
+      },
+      "common_band_letter": null
+    },
+    {
+      "wr_size": "WR-187",
+      "iec_60153_2": "R48",
+      "inside_width_mm": 47.55,
+      "inside_height_mm": 22.15,
+      "te10_cutoff_ghz": 3.15,
+      "recommended_band_ghz": {
+        "min": 3.95,
+        "max": 5.85
+      },
+      "common_band_letter": "C"
+    },
+    {
+      "wr_size": "WR-159",
+      "iec_60153_2": "R58",
+      "inside_width_mm": 40.39,
+      "inside_height_mm": 20.19,
+      "te10_cutoff_ghz": 3.71,
+      "recommended_band_ghz": {
+        "min": 4.9,
+        "max": 7.05
+      },
+      "common_band_letter": null
+    },
+    {
+      "wr_size": "WR-137",
+      "iec_60153_2": "R70",
+      "inside_width_mm": 34.85,
+      "inside_height_mm": 15.8,
+      "te10_cutoff_ghz": 4.3,
+      "recommended_band_ghz": {
+        "min": 5.85,
+        "max": 8.2
+      },
+      "common_band_letter": null
+    },
+    {
+      "wr_size": "WR-112",
+      "iec_60153_2": "R84",
+      "inside_width_mm": 28.5,
+      "inside_height_mm": 12.62,
+      "te10_cutoff_ghz": 5.26,
+      "recommended_band_ghz": {
+        "min": 7.05,
+        "max": 10.0
+      },
+      "common_band_letter": null
+    },
+    {
+      "wr_size": "WR-90",
+      "iec_60153_2": "R100",
+      "inside_width_mm": 22.86,
+      "inside_height_mm": 10.16,
+      "te10_cutoff_ghz": 6.56,
+      "recommended_band_ghz": {
+        "min": 8.2,
+        "max": 12.4
+      },
+      "common_band_letter": "X"
+    },
+    {
+      "wr_size": "WR-75",
+      "iec_60153_2": "R120",
+      "inside_width_mm": 19.05,
+      "inside_height_mm": 9.52,
+      "te10_cutoff_ghz": 7.87,
+      "recommended_band_ghz": {
+        "min": 10.0,
+        "max": 15.0
+      },
+      "common_band_letter": null
+    },
+    {
+      "wr_size": "WR-62",
+      "iec_60153_2": "R140",
+      "inside_width_mm": 15.8,
+      "inside_height_mm": 7.9,
+      "te10_cutoff_ghz": 9.49,
+      "recommended_band_ghz": {
+        "min": 12.4,
+        "max": 18.0
+      },
+      "common_band_letter": "Ku"
+    },
+    {
+      "wr_size": "WR-51",
+      "iec_60153_2": "R180",
+      "inside_width_mm": 12.96,
+      "inside_height_mm": 6.48,
+      "te10_cutoff_ghz": 11.57,
+      "recommended_band_ghz": {
+        "min": 15.0,
+        "max": 22.0
+      },
+      "common_band_letter": null
+    },
+    {
+      "wr_size": "WR-42",
+      "iec_60153_2": "R220",
+      "inside_width_mm": 10.67,
+      "inside_height_mm": 4.32,
+      "te10_cutoff_ghz": 14.05,
+      "recommended_band_ghz": {
+        "min": 18.0,
+        "max": 26.5
+      },
+      "common_band_letter": "K"
+    },
+    {
+      "wr_size": "WR-34",
+      "iec_60153_2": "R260",
+      "inside_width_mm": 8.64,
+      "inside_height_mm": 4.32,
+      "te10_cutoff_ghz": 17.35,
+      "recommended_band_ghz": {
+        "min": 22.0,
+        "max": 33.0
+      },
+      "common_band_letter": null
+    },
+    {
+      "wr_size": "WR-28",
+      "iec_60153_2": "R320",
+      "inside_width_mm": 7.11,
+      "inside_height_mm": 3.56,
+      "te10_cutoff_ghz": 21.08,
+      "recommended_band_ghz": {
+        "min": 26.5,
+        "max": 40.0
+      },
+      "common_band_letter": "Ka"
+    },
+    {
+      "wr_size": "WR-22",
+      "iec_60153_2": "R400",
+      "inside_width_mm": 5.69,
+      "inside_height_mm": 2.85,
+      "te10_cutoff_ghz": 26.34,
+      "recommended_band_ghz": {
+        "min": 33.0,
+        "max": 50.0
+      },
+      "common_band_letter": "Q"
+    },
+    {
+      "wr_size": "WR-19",
+      "iec_60153_2": "R500",
+      "inside_width_mm": 4.78,
+      "inside_height_mm": 2.39,
+      "te10_cutoff_ghz": 31.36,
+      "recommended_band_ghz": {
+        "min": 40.0,
+        "max": 60.0
+      },
+      "common_band_letter": "U"
+    },
+    {
+      "wr_size": "WR-15",
+      "iec_60153_2": "R620",
+      "inside_width_mm": 3.76,
+      "inside_height_mm": 1.88,
+      "te10_cutoff_ghz": 39.87,
+      "recommended_band_ghz": {
+        "min": 50.0,
+        "max": 75.0
+      },
+      "common_band_letter": "V"
+    },
+    {
+      "wr_size": "WR-12",
+      "iec_60153_2": "R740",
+      "inside_width_mm": 3.1,
+      "inside_height_mm": 1.55,
+      "te10_cutoff_ghz": 48.35,
+      "recommended_band_ghz": {
+        "min": 60.0,
+        "max": 90.0
+      },
+      "common_band_letter": "E"
+    },
+    {
+      "wr_size": "WR-10",
+      "iec_60153_2": "R900",
+      "inside_width_mm": 2.54,
+      "inside_height_mm": 1.27,
+      "te10_cutoff_ghz": 59.01,
+      "recommended_band_ghz": {
+        "min": 75.0,
+        "max": 110.0
+      },
+      "common_band_letter": "W"
+    }
+  ]
+}
