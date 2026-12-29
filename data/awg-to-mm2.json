@@ -1,0 +1,363 @@
+{
+  "title": "American Wire Gauge (AWG) to metric mm² conversion table (4/0 to 40 AWG)",
+  "source": "Computed from the ASTM B258 geometric formula: d(mm) = 0.127 × 92^((36 − n) / 39), where n = 0 for 1/0, −1 for 2/0, −2 for 3/0, −3 for 4/0.",
+  "notes": [
+    "Values apply to solid round annealed copper conductors (100% IACS resistivity = 0.017241 Ω·mm²/m at 20 °C, copper density = 8.89 g/cm³).",
+    "Stranded AWG conductors have a slightly larger overall diameter than solid wire of the same cross-sectional area."
+  ],
+  "maintainer": "CABLEMIND (https://cablemind.net/guides/awg-to-mm2/)",
+  "rows": [
+    {
+      "awg": "4/0",
+      "gauge_number": -3,
+      "diameter_mm": 11.684,
+      "cross_section_mm2": 107.2193,
+      "nominal_copper_mass_kg_per_km": 953.18,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 0.161
+    },
+    {
+      "awg": "3/0",
+      "gauge_number": -2,
+      "diameter_mm": 10.4049,
+      "cross_section_mm2": 85.0288,
+      "nominal_copper_mass_kg_per_km": 755.91,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 0.203
+    },
+    {
+      "awg": "2/0",
+      "gauge_number": -1,
+      "diameter_mm": 9.2658,
+      "cross_section_mm2": 67.4309,
+      "nominal_copper_mass_kg_per_km": 599.46,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 0.256
+    },
+    {
+      "awg": "1/0",
+      "gauge_number": 0,
+      "diameter_mm": 8.2515,
+      "cross_section_mm2": 53.4751,
+      "nominal_copper_mass_kg_per_km": 475.39,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 0.322
+    },
+    {
+      "awg": "1",
+      "gauge_number": 1,
+      "diameter_mm": 7.3481,
+      "cross_section_mm2": 42.4077,
+      "nominal_copper_mass_kg_per_km": 377.0,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 0.407
+    },
+    {
+      "awg": "2",
+      "gauge_number": 2,
+      "diameter_mm": 6.5437,
+      "cross_section_mm2": 33.6308,
+      "nominal_copper_mass_kg_per_km": 298.98,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 0.513
+    },
+    {
+      "awg": "3",
+      "gauge_number": 3,
+      "diameter_mm": 5.8273,
+      "cross_section_mm2": 26.6705,
+      "nominal_copper_mass_kg_per_km": 237.1,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 0.646
+    },
+    {
+      "awg": "4",
+      "gauge_number": 4,
+      "diameter_mm": 5.1894,
+      "cross_section_mm2": 21.1506,
+      "nominal_copper_mass_kg_per_km": 188.03,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 0.815
+    },
+    {
+      "awg": "5",
+      "gauge_number": 5,
+      "diameter_mm": 4.6213,
+      "cross_section_mm2": 16.7732,
+      "nominal_copper_mass_kg_per_km": 149.11,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 1.028
+    },
+    {
+      "awg": "6",
+      "gauge_number": 6,
+      "diameter_mm": 4.1154,
+      "cross_section_mm2": 13.3018,
+      "nominal_copper_mass_kg_per_km": 118.25,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 1.296
+    },
+    {
+      "awg": "7",
+      "gauge_number": 7,
+      "diameter_mm": 3.6649,
+      "cross_section_mm2": 10.5488,
+      "nominal_copper_mass_kg_per_km": 93.78,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 1.634
+    },
+    {
+      "awg": "8",
+      "gauge_number": 8,
+      "diameter_mm": 3.2636,
+      "cross_section_mm2": 8.3656,
+      "nominal_copper_mass_kg_per_km": 74.37,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 2.061
+    },
+    {
+      "awg": "9",
+      "gauge_number": 9,
+      "diameter_mm": 2.9064,
+      "cross_section_mm2": 6.6342,
+      "nominal_copper_mass_kg_per_km": 58.98,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 2.599
+    },
+    {
+      "awg": "10",
+      "gauge_number": 10,
+      "diameter_mm": 2.5882,
+      "cross_section_mm2": 5.2612,
+      "nominal_copper_mass_kg_per_km": 46.77,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 3.277
+    },
+    {
+      "awg": "11",
+      "gauge_number": 11,
+      "diameter_mm": 2.3048,
+      "cross_section_mm2": 4.1723,
+      "nominal_copper_mass_kg_per_km": 37.09,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 4.132
+    },
+    {
+      "awg": "12",
+      "gauge_number": 12,
+      "diameter_mm": 2.0525,
+      "cross_section_mm2": 3.3088,
+      "nominal_copper_mass_kg_per_km": 29.41,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 5.211
+    },
+    {
+      "awg": "13",
+      "gauge_number": 13,
+      "diameter_mm": 1.8278,
+      "cross_section_mm2": 2.624,
+      "nominal_copper_mass_kg_per_km": 23.33,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 6.571
+    },
+    {
+      "awg": "14",
+      "gauge_number": 14,
+      "diameter_mm": 1.6277,
+      "cross_section_mm2": 2.0809,
+      "nominal_copper_mass_kg_per_km": 18.5,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 8.285
+    },
+    {
+      "awg": "15",
+      "gauge_number": 15,
+      "diameter_mm": 1.4495,
+      "cross_section_mm2": 1.6502,
+      "nominal_copper_mass_kg_per_km": 14.67,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 10.448
+    },
+    {
+      "awg": "16",
+      "gauge_number": 16,
+      "diameter_mm": 1.2908,
+      "cross_section_mm2": 1.3087,
+      "nominal_copper_mass_kg_per_km": 11.63,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 13.174
+    },
+    {
+      "awg": "17",
+      "gauge_number": 17,
+      "diameter_mm": 1.1495,
+      "cross_section_mm2": 1.0378,
+      "nominal_copper_mass_kg_per_km": 9.23,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 16.612
+    },
+    {
+      "awg": "18",
+      "gauge_number": 18,
+      "diameter_mm": 1.0237,
+      "cross_section_mm2": 0.823,
+      "nominal_copper_mass_kg_per_km": 7.32,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 20.948
+    },
+    {
+      "awg": "19",
+      "gauge_number": 19,
+      "diameter_mm": 0.9116,
+      "cross_section_mm2": 0.6527,
+      "nominal_copper_mass_kg_per_km": 5.8,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 26.415
+    },
+    {
+      "awg": "20",
+      "gauge_number": 20,
+      "diameter_mm": 0.8118,
+      "cross_section_mm2": 0.5176,
+      "nominal_copper_mass_kg_per_km": 4.6,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 33.308
+    },
+    {
+      "awg": "21",
+      "gauge_number": 21,
+      "diameter_mm": 0.7229,
+      "cross_section_mm2": 0.4105,
+      "nominal_copper_mass_kg_per_km": 3.65,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 42.001
+    },
+    {
+      "awg": "22",
+      "gauge_number": 22,
+      "diameter_mm": 0.6438,
+      "cross_section_mm2": 0.3255,
+      "nominal_copper_mass_kg_per_km": 2.89,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 52.962
+    },
+    {
+      "awg": "23",
+      "gauge_number": 23,
+      "diameter_mm": 0.5733,
+      "cross_section_mm2": 0.2582,
+      "nominal_copper_mass_kg_per_km": 2.3,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 66.784
+    },
+    {
+      "awg": "24",
+      "gauge_number": 24,
+      "diameter_mm": 0.5106,
+      "cross_section_mm2": 0.2047,
+      "nominal_copper_mass_kg_per_km": 1.82,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 84.213
+    },
+    {
+      "awg": "25",
+      "gauge_number": 25,
+      "diameter_mm": 0.4547,
+      "cross_section_mm2": 0.1624,
+      "nominal_copper_mass_kg_per_km": 1.44,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 106.191
+    },
+    {
+      "awg": "26",
+      "gauge_number": 26,
+      "diameter_mm": 0.4049,
+      "cross_section_mm2": 0.1288,
+      "nominal_copper_mass_kg_per_km": 1.14,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 133.904
+    },
+    {
+      "awg": "27",
+      "gauge_number": 27,
+      "diameter_mm": 0.3606,
+      "cross_section_mm2": 0.1021,
+      "nominal_copper_mass_kg_per_km": 0.91,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 168.85
+    },
+    {
+      "awg": "28",
+      "gauge_number": 28,
+      "diameter_mm": 0.3211,
+      "cross_section_mm2": 0.081,
+      "nominal_copper_mass_kg_per_km": 0.72,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 212.916
+    },
+    {
+      "awg": "29",
+      "gauge_number": 29,
+      "diameter_mm": 0.2859,
+      "cross_section_mm2": 0.0642,
+      "nominal_copper_mass_kg_per_km": 0.57,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 268.482
+    },
+    {
+      "awg": "30",
+      "gauge_number": 30,
+      "diameter_mm": 0.2546,
+      "cross_section_mm2": 0.0509,
+      "nominal_copper_mass_kg_per_km": 0.45,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 338.55
+    },
+    {
+      "awg": "31",
+      "gauge_number": 31,
+      "diameter_mm": 0.2268,
+      "cross_section_mm2": 0.0404,
+      "nominal_copper_mass_kg_per_km": 0.36,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 426.904
+    },
+    {
+      "awg": "32",
+      "gauge_number": 32,
+      "diameter_mm": 0.2019,
+      "cross_section_mm2": 0.032,
+      "nominal_copper_mass_kg_per_km": 0.28,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 538.315
+    },
+    {
+      "awg": "33",
+      "gauge_number": 33,
+      "diameter_mm": 0.1798,
+      "cross_section_mm2": 0.0254,
+      "nominal_copper_mass_kg_per_km": 0.23,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 678.803
+    },
+    {
+      "awg": "34",
+      "gauge_number": 34,
+      "diameter_mm": 0.1601,
+      "cross_section_mm2": 0.0201,
+      "nominal_copper_mass_kg_per_km": 0.18,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 855.955
+    },
+    {
+      "awg": "35",
+      "gauge_number": 35,
+      "diameter_mm": 0.1426,
+      "cross_section_mm2": 0.016,
+      "nominal_copper_mass_kg_per_km": 0.14,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 1079.339
+    },
+    {
+      "awg": "36",
+      "gauge_number": 36,
+      "diameter_mm": 0.127,
+      "cross_section_mm2": 0.0127,
+      "nominal_copper_mass_kg_per_km": 0.11,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 1361.022
+    },
+    {
+      "awg": "37",
+      "gauge_number": 37,
+      "diameter_mm": 0.1131,
+      "cross_section_mm2": 0.01,
+      "nominal_copper_mass_kg_per_km": 0.09,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 1716.217
+    },
+    {
+      "awg": "38",
+      "gauge_number": 38,
+      "diameter_mm": 0.1007,
+      "cross_section_mm2": 0.008,
+      "nominal_copper_mass_kg_per_km": 0.07,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 2164.11
+    },
+    {
+      "awg": "39",
+      "gauge_number": 39,
+      "diameter_mm": 0.0897,
+      "cross_section_mm2": 0.0063,
+      "nominal_copper_mass_kg_per_km": 0.06,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 2728.892
+    },
+    {
+      "awg": "40",
+      "gauge_number": 40,
+      "diameter_mm": 0.0799,
+      "cross_section_mm2": 0.005,
+      "nominal_copper_mass_kg_per_km": 0.04,
+      "annealed_copper_dc_resistance_20c_ohm_per_km": 3441.069
+    }
+  ]
+}
