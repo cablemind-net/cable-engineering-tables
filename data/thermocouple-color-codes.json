@@ -1,0 +1,441 @@
+{
+  "title": "Thermocouple extension and compensating cable colour codes across 7 international and legacy national standards",
+  "source": "Compiled from IEC 60584-3:2021, ANSI/ISA MC96.1-1982, GB/T 4989-2013, JIS C 1610, and legacy DIN 43714, BS 1843 and NF C 42-324 reference charts.",
+  "notes": [
+    "Always verify polarity by conductor grade and marking when joining cables from different regions: red is negative under ANSI MC96.1 but positive under GB/T 4989, JIS C 1610 Class 2 and DIN 43714.",
+    "Null values mark combinations where legacy published colour charts disagree or leave the entry undefined."
+  ],
+  "maintainer": "CABLEMIND (https://cablemind.net/guides/thermocouple-compensating-cable-colour-code/)",
+  "rows": [
+    {
+      "standard": "IEC 60584-3",
+      "region_scope": "International / Europe (also JIS C 1610 Class 1)",
+      "thermocouple_type": "K",
+      "grades": "KX, KCA, KCB",
+      "positive_core": "Green",
+      "negative_core": "White",
+      "sheath": "Green",
+      "note": null
+    },
+    {
+      "standard": "IEC 60584-3",
+      "region_scope": "International / Europe (also JIS C 1610 Class 1)",
+      "thermocouple_type": "J",
+      "grades": "JX",
+      "positive_core": "Black",
+      "negative_core": "White",
+      "sheath": "Black",
+      "note": null
+    },
+    {
+      "standard": "IEC 60584-3",
+      "region_scope": "International / Europe (also JIS C 1610 Class 1)",
+      "thermocouple_type": "T",
+      "grades": "TX",
+      "positive_core": "Brown",
+      "negative_core": "White",
+      "sheath": "Brown",
+      "note": null
+    },
+    {
+      "standard": "IEC 60584-3",
+      "region_scope": "International / Europe (also JIS C 1610 Class 1)",
+      "thermocouple_type": "E",
+      "grades": "EX",
+      "positive_core": "Violet",
+      "negative_core": "White",
+      "sheath": "Violet",
+      "note": null
+    },
+    {
+      "standard": "IEC 60584-3",
+      "region_scope": "International / Europe (also JIS C 1610 Class 1)",
+      "thermocouple_type": "N",
+      "grades": "NX, NC",
+      "positive_core": "Pink",
+      "negative_core": "White",
+      "sheath": "Pink",
+      "note": null
+    },
+    {
+      "standard": "IEC 60584-3",
+      "region_scope": "International / Europe (also JIS C 1610 Class 1)",
+      "thermocouple_type": "R, S",
+      "grades": "RCA, RCB, SCA, SCB",
+      "positive_core": "Orange",
+      "negative_core": "White",
+      "sheath": "Orange",
+      "note": null
+    },
+    {
+      "standard": "IEC 60584-3",
+      "region_scope": "International / Europe (also JIS C 1610 Class 1)",
+      "thermocouple_type": "B",
+      "grades": "BC",
+      "positive_core": "Grey",
+      "negative_core": "White",
+      "sheath": "Grey",
+      "note": null
+    },
+    {
+      "standard": "IEC 60584-3",
+      "region_scope": "International / Europe (also JIS C 1610 Class 1)",
+      "thermocouple_type": "Any (intrinsically safe)",
+      "grades": "All",
+      "positive_core": "Type colour",
+      "negative_core": "White",
+      "sheath": "Blue",
+      "note": "Intrinsically safe circuits use blue outer sheath"
+    },
+    {
+      "standard": "ANSI MC96.1",
+      "region_scope": "United States",
+      "thermocouple_type": "K",
+      "grades": "KX",
+      "positive_core": "Yellow",
+      "negative_core": "Red",
+      "sheath": "Yellow",
+      "note": "Negative wire is red in ANSI MC96.1"
+    },
+    {
+      "standard": "ANSI MC96.1",
+      "region_scope": "United States",
+      "thermocouple_type": "J",
+      "grades": "JX",
+      "positive_core": "White",
+      "negative_core": "Red",
+      "sheath": "Black",
+      "note": null
+    },
+    {
+      "standard": "ANSI MC96.1",
+      "region_scope": "United States",
+      "thermocouple_type": "T",
+      "grades": "TX",
+      "positive_core": "Blue",
+      "negative_core": "Red",
+      "sheath": "Blue",
+      "note": null
+    },
+    {
+      "standard": "ANSI MC96.1",
+      "region_scope": "United States",
+      "thermocouple_type": "E",
+      "grades": "EX",
+      "positive_core": "Purple",
+      "negative_core": "Red",
+      "sheath": "Purple",
+      "note": null
+    },
+    {
+      "standard": "ANSI MC96.1",
+      "region_scope": "United States",
+      "thermocouple_type": "N",
+      "grades": "NX",
+      "positive_core": "Orange",
+      "negative_core": "Red",
+      "sheath": "Orange",
+      "note": "From published US charts (not in 1982 table)"
+    },
+    {
+      "standard": "ANSI MC96.1",
+      "region_scope": "United States",
+      "thermocouple_type": "R, S",
+      "grades": "SX",
+      "positive_core": "Black",
+      "negative_core": "Red",
+      "sheath": "Green",
+      "note": null
+    },
+    {
+      "standard": "ANSI MC96.1",
+      "region_scope": "United States",
+      "thermocouple_type": "B",
+      "grades": "BX",
+      "positive_core": "Grey",
+      "negative_core": "Red",
+      "sheath": "Grey",
+      "note": "Copper conductors generally used for reference junctions up to 100 °C"
+    },
+    {
+      "standard": "GB/T 4989",
+      "region_scope": "China (GB/T 4989-2013)",
+      "thermocouple_type": "K",
+      "grades": "KX",
+      "positive_core": "Red",
+      "negative_core": "Black",
+      "sheath": "Black / Grey / Yellow (by service & accuracy); Blue (IS)",
+      "note": null
+    },
+    {
+      "standard": "GB/T 4989",
+      "region_scope": "China (GB/T 4989-2013)",
+      "thermocouple_type": "K",
+      "grades": "KCA, KCB",
+      "positive_core": "Red",
+      "negative_core": "Blue",
+      "sheath": "Black / Grey / Yellow (by service & accuracy); Blue (IS)",
+      "note": null
+    },
+    {
+      "standard": "GB/T 4989",
+      "region_scope": "China (GB/T 4989-2013)",
+      "thermocouple_type": "J",
+      "grades": "JX",
+      "positive_core": "Red",
+      "negative_core": "Purple",
+      "sheath": "Black / Grey / Yellow (by service & accuracy); Blue (IS)",
+      "note": null
+    },
+    {
+      "standard": "GB/T 4989",
+      "region_scope": "China (GB/T 4989-2013)",
+      "thermocouple_type": "T",
+      "grades": "TX",
+      "positive_core": "Red",
+      "negative_core": "White",
+      "sheath": "Black / Grey / Yellow (by service & accuracy); Blue (IS)",
+      "note": null
+    },
+    {
+      "standard": "GB/T 4989",
+      "region_scope": "China (GB/T 4989-2013)",
+      "thermocouple_type": "E",
+      "grades": "EX",
+      "positive_core": "Red",
+      "negative_core": "Brown",
+      "sheath": "Black / Grey / Yellow (by service & accuracy); Blue (IS)",
+      "note": null
+    },
+    {
+      "standard": "GB/T 4989",
+      "region_scope": "China (GB/T 4989-2013)",
+      "thermocouple_type": "N",
+      "grades": "NX, NC",
+      "positive_core": "Red",
+      "negative_core": "Grey",
+      "sheath": "Black / Grey / Yellow (by service & accuracy); Blue (IS)",
+      "note": null
+    },
+    {
+      "standard": "GB/T 4989",
+      "region_scope": "China (GB/T 4989-2013)",
+      "thermocouple_type": "R, S",
+      "grades": "RC, SC",
+      "positive_core": "Red",
+      "negative_core": "Green",
+      "sheath": "Black / Grey / Yellow (by service & accuracy); Blue (IS)",
+      "note": null
+    },
+    {
+      "standard": "JIS C 1610 Class 2",
+      "region_scope": "Japan (legacy code; Class 1 uses IEC)",
+      "thermocouple_type": "K",
+      "grades": "KX, KCA, KCB",
+      "positive_core": "Red",
+      "negative_core": "White",
+      "sheath": "Blue",
+      "note": null
+    },
+    {
+      "standard": "JIS C 1610 Class 2",
+      "region_scope": "Japan (legacy code; Class 1 uses IEC)",
+      "thermocouple_type": "J",
+      "grades": "JX",
+      "positive_core": "Red",
+      "negative_core": "White",
+      "sheath": "Yellow",
+      "note": null
+    },
+    {
+      "standard": "JIS C 1610 Class 2",
+      "region_scope": "Japan (legacy code; Class 1 uses IEC)",
+      "thermocouple_type": "T",
+      "grades": "TX",
+      "positive_core": "Red",
+      "negative_core": "White",
+      "sheath": "Brown",
+      "note": null
+    },
+    {
+      "standard": "JIS C 1610 Class 2",
+      "region_scope": "Japan (legacy code; Class 1 uses IEC)",
+      "thermocouple_type": "E",
+      "grades": "EX",
+      "positive_core": "Red",
+      "negative_core": "White",
+      "sheath": "Purple",
+      "note": null
+    },
+    {
+      "standard": "JIS C 1610 Class 2",
+      "region_scope": "Japan (legacy code; Class 1 uses IEC)",
+      "thermocouple_type": "R, S",
+      "grades": "RCA, SCA",
+      "positive_core": "Red",
+      "negative_core": "White",
+      "sheath": "Black",
+      "note": null
+    },
+    {
+      "standard": "JIS C 1610 Class 2",
+      "region_scope": "Japan (legacy code; Class 1 uses IEC)",
+      "thermocouple_type": "B",
+      "grades": "BC",
+      "positive_core": "Red",
+      "negative_core": null,
+      "sheath": "Grey",
+      "note": "Published charts disagree on negative core (grey or brown)"
+    },
+    {
+      "standard": "DIN 43714",
+      "region_scope": "Germany (legacy; replaced by DIN EN 60584-3)",
+      "thermocouple_type": "K",
+      "grades": null,
+      "positive_core": "Red",
+      "negative_core": "Green",
+      "sheath": "Green",
+      "note": null
+    },
+    {
+      "standard": "DIN 43714",
+      "region_scope": "Germany (legacy; replaced by DIN EN 60584-3)",
+      "thermocouple_type": "L (Fe-CuNi)",
+      "grades": null,
+      "positive_core": "Red",
+      "negative_core": "Blue",
+      "sheath": "Blue",
+      "note": "Shown against J on some legacy charts"
+    },
+    {
+      "standard": "DIN 43714",
+      "region_scope": "Germany (legacy; replaced by DIN EN 60584-3)",
+      "thermocouple_type": "U (Cu-CuNi)",
+      "grades": null,
+      "positive_core": "Red",
+      "negative_core": "Brown",
+      "sheath": "Brown",
+      "note": "Shown against T on some legacy charts"
+    },
+    {
+      "standard": "DIN 43714",
+      "region_scope": "Germany (legacy; replaced by DIN EN 60584-3)",
+      "thermocouple_type": "R, S",
+      "grades": null,
+      "positive_core": "Red",
+      "negative_core": "White",
+      "sheath": "White",
+      "note": null
+    },
+    {
+      "standard": "DIN 43714",
+      "region_scope": "Germany (legacy; replaced by DIN EN 60584-3)",
+      "thermocouple_type": "E",
+      "grades": null,
+      "positive_core": "Red",
+      "negative_core": null,
+      "sheath": null,
+      "note": "Published charts disagree on negative/sheath colours"
+    },
+    {
+      "standard": "BS 1843",
+      "region_scope": "United Kingdom (withdrawn 1993; now BS EN 60584-3)",
+      "thermocouple_type": "K",
+      "grades": "KX",
+      "positive_core": "Brown",
+      "negative_core": "Blue",
+      "sheath": "Red",
+      "note": null
+    },
+    {
+      "standard": "BS 1843",
+      "region_scope": "United Kingdom (withdrawn 1993; now BS EN 60584-3)",
+      "thermocouple_type": "J",
+      "grades": null,
+      "positive_core": "Yellow",
+      "negative_core": "Blue",
+      "sheath": "Black",
+      "note": null
+    },
+    {
+      "standard": "BS 1843",
+      "region_scope": "United Kingdom (withdrawn 1993; now BS EN 60584-3)",
+      "thermocouple_type": "T",
+      "grades": null,
+      "positive_core": "White",
+      "negative_core": "Blue",
+      "sheath": "Blue",
+      "note": null
+    },
+    {
+      "standard": "BS 1843",
+      "region_scope": "United Kingdom (withdrawn 1993; now BS EN 60584-3)",
+      "thermocouple_type": "E",
+      "grades": null,
+      "positive_core": "Brown",
+      "negative_core": "Blue",
+      "sheath": "Brown",
+      "note": null
+    },
+    {
+      "standard": "BS 1843",
+      "region_scope": "United Kingdom (withdrawn 1993; now BS EN 60584-3)",
+      "thermocouple_type": "R, S",
+      "grades": null,
+      "positive_core": "White",
+      "negative_core": "Blue",
+      "sheath": "Green",
+      "note": null
+    },
+    {
+      "standard": "NF C 42-324 (pre-1993)",
+      "region_scope": "France (legacy; now NF EN 60584-3)",
+      "thermocouple_type": "K",
+      "grades": "KX",
+      "positive_core": "Yellow",
+      "negative_core": "Violet",
+      "sheath": null,
+      "note": "Legacy charts vary on sheath colour (violet or yellow)"
+    },
+    {
+      "standard": "NF C 42-324 (pre-1993)",
+      "region_scope": "France (legacy; now NF EN 60584-3)",
+      "thermocouple_type": "J",
+      "grades": null,
+      "positive_core": "Yellow",
+      "negative_core": "Black",
+      "sheath": "Black",
+      "note": null
+    },
+    {
+      "standard": "NF C 42-324 (pre-1993)",
+      "region_scope": "France (legacy; now NF EN 60584-3)",
+      "thermocouple_type": "T",
+      "grades": null,
+      "positive_core": "Yellow",
+      "negative_core": "Blue",
+      "sheath": "Blue",
+      "note": null
+    },
+    {
+      "standard": "NF C 42-324 (pre-1993)",
+      "region_scope": "France (legacy; now NF EN 60584-3)",
+      "thermocouple_type": "R, S",
+      "grades": null,
+      "positive_core": "Yellow",
+      "negative_core": "Green",
+      "sheath": "Green",
+      "note": null
+    },
+    {
+      "standard": "NF C 42-324 (pre-1993)",
+      "region_scope": "France (legacy; now NF EN 60584-3)",
+      "thermocouple_type": "E",
+      "grades": null,
+      "positive_core": "Yellow",
+      "negative_core": null,
+      "sheath": null,
+      "note": "Legacy charts disagree on negative/sheath colours"
+    }
+  ]
+}
