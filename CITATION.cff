@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "cable-engineering-tables: Machine-Readable Reference Datasets for Cable and RF Interconnect Engineering"
+message: "If you use these reference tables in tooling, documentation, or engineering calculations, please cite this repository."
+type: dataset
+authors:
+  - name: "CABLEMIND"
+    website: "https://cablemind.net"
+    email: "sales@cablemind.net"
+    city: "Suining"
+    region: "Sichuan"
+    country: "CN"
+repository-code: "https://github.com/cablemind-net/cable-engineering-tables"
+url: "https://cablemind.net/select/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-29"
+keywords:
+  - wire-and-cable
+  - rf-engineering
+  - microwave
+  - iec-61169
+  - iec-60228
+  - awg
+  - waveguide
+  - thermocouple
