@@ -1,0 +1,146 @@
+{
+  "title": "Copper conductors: maximum DC resistance at 20 °C by nominal cross-section (IEC 60228 classes 1, 2 and 5)",
+  "source": "IEC 60228, maximum resistance of conductors at 20 °C for classes 1, 2 and 5, summarised for reference. The standard itself is the authority; buy it from the IEC webstore (https://webstore.iec.ch).",
+  "notes": [
+    "nominal_copper_mass_kg_per_km = cross-section (mm²) × 8.89 g/cm³ (density of copper). It is a geometric figure for one conductor, not a cable weight: stranding lay-up, tinning and insulation are not included.",
+    "Class 1 = solid, class 2 = stranded, class 5 = flexible."
+  ],
+  "maintainer": "CABLEMIND (https://cablemind.net/select/#copper)",
+  "rows": [
+    {
+      "cross_section_mm2": 1.5,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 12.1,
+        "class_5_plain_copper": 13.3,
+        "class_5_tinned_copper": 13.7
+      },
+      "nominal_copper_mass_kg_per_km": 13.34
+    },
+    {
+      "cross_section_mm2": 2.5,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 7.41,
+        "class_5_plain_copper": 7.98,
+        "class_5_tinned_copper": 8.21
+      },
+      "nominal_copper_mass_kg_per_km": 22.23
+    },
+    {
+      "cross_section_mm2": 4,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 4.61,
+        "class_5_plain_copper": 4.95,
+        "class_5_tinned_copper": 5.09
+      },
+      "nominal_copper_mass_kg_per_km": 35.56
+    },
+    {
+      "cross_section_mm2": 6,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 3.08,
+        "class_5_plain_copper": 3.3,
+        "class_5_tinned_copper": 3.39
+      },
+      "nominal_copper_mass_kg_per_km": 53.34
+    },
+    {
+      "cross_section_mm2": 10,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 1.83,
+        "class_5_plain_copper": 1.91,
+        "class_5_tinned_copper": 1.95
+      },
+      "nominal_copper_mass_kg_per_km": 88.9
+    },
+    {
+      "cross_section_mm2": 16,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 1.15,
+        "class_5_plain_copper": 1.21,
+        "class_5_tinned_copper": 1.24
+      },
+      "nominal_copper_mass_kg_per_km": 142.24
+    },
+    {
+      "cross_section_mm2": 25,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.727,
+        "class_5_plain_copper": 0.78,
+        "class_5_tinned_copper": 0.795
+      },
+      "nominal_copper_mass_kg_per_km": 222.25
+    },
+    {
+      "cross_section_mm2": 35,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.524,
+        "class_5_plain_copper": 0.554,
+        "class_5_tinned_copper": 0.565
+      },
+      "nominal_copper_mass_kg_per_km": 311.15
+    },
+    {
+      "cross_section_mm2": 50,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.387,
+        "class_5_plain_copper": 0.386,
+        "class_5_tinned_copper": 0.393
+      },
+      "nominal_copper_mass_kg_per_km": 444.5
+    },
+    {
+      "cross_section_mm2": 70,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.268,
+        "class_5_plain_copper": 0.272,
+        "class_5_tinned_copper": 0.277
+      },
+      "nominal_copper_mass_kg_per_km": 622.3
+    },
+    {
+      "cross_section_mm2": 95,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.193,
+        "class_5_plain_copper": 0.206,
+        "class_5_tinned_copper": 0.21
+      },
+      "nominal_copper_mass_kg_per_km": 844.55
+    },
+    {
+      "cross_section_mm2": 120,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.153,
+        "class_5_plain_copper": 0.161,
+        "class_5_tinned_copper": 0.164
+      },
+      "nominal_copper_mass_kg_per_km": 1066.8
+    },
+    {
+      "cross_section_mm2": 150,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.124,
+        "class_5_plain_copper": 0.129,
+        "class_5_tinned_copper": 0.132
+      },
+      "nominal_copper_mass_kg_per_km": 1333.5
+    },
+    {
+      "cross_section_mm2": 185,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.0991,
+        "class_5_plain_copper": 0.106,
+        "class_5_tinned_copper": 0.108
+      },
+      "nominal_copper_mass_kg_per_km": 1644.65
+    },
+    {
+      "cross_section_mm2": 240,
+      "max_dc_resistance_20c_ohm_per_km": {
+        "class_1_2_plain_copper": 0.0754,
+        "class_5_plain_copper": 0.0801,
+        "class_5_tinned_copper": 0.0817
+      },
+      "nominal_copper_mass_kg_per_km": 2133.6
+    }
+  ]
+}
