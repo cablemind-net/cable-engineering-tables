@@ -1,0 +1,472 @@
+{
+  "title": "IEC 61169: sectional specifications of RF connectors, by connector series",
+  "source": "IEC webstore catalogue of IEC 61169 parts, checked 2026-11-21 and 2026-12-02 (https://webstore.iec.ch). Part titles and editions only; ratings are those printed in each part.",
+  "maintainer": "CABLEMIND (https://cablemind.net/standards/iec-61169/)",
+  "sectional_specifications": [
+    {
+      "part": "IEC 61169-2",
+      "connector_series": "Type 9.52",
+      "impedance": null,
+      "coupling": null,
+      "frequency_in_the_part": "3 GHz",
+      "latest_edition": "2007"
+    },
+    {
+      "part": "IEC 61169-4",
+      "connector_series": "7-16",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": null,
+      "latest_edition": "2008"
+    },
+    {
+      "part": "IEC 61169-8",
+      "connector_series": "BNC",
+      "impedance": "50 Ω",
+      "coupling": "Bayonet",
+      "frequency_in_the_part": null,
+      "latest_edition": "2007"
+    },
+    {
+      "part": "IEC 61169-10",
+      "connector_series": "SMB",
+      "impedance": "50 Ω",
+      "coupling": "Snap-on",
+      "frequency_in_the_part": "4 GHz",
+      "latest_edition": "2024"
+    },
+    {
+      "part": "IEC 61169-11",
+      "connector_series": "4.1-9.5",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "14 GHz",
+      "latest_edition": "2017"
+    },
+    {
+      "part": "IEC 61169-14",
+      "connector_series": "3.5/12",
+      "impedance": "75 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "12 GHz",
+      "latest_edition": "2010"
+    },
+    {
+      "part": "IEC 61169-15",
+      "connector_series": "SMA",
+      "impedance": "50 Ω",
+      "coupling": "Screw, 1/4-36 UNS",
+      "frequency_in_the_part": null,
+      "latest_edition": "2021"
+    },
+    {
+      "part": "IEC 61169-16",
+      "connector_series": "N",
+      "impedance": "50 Ω; 75 Ω in an informative annex",
+      "coupling": "Screw, 5/8-24 UNEF",
+      "frequency_in_the_part": null,
+      "latest_edition": "2006"
+    },
+    {
+      "part": "IEC 61169-17",
+      "connector_series": "TNC",
+      "impedance": "50 Ω",
+      "coupling": "Screw, 7/16-28 UNEF",
+      "frequency_in_the_part": "11 GHz",
+      "latest_edition": "2022"
+    },
+    {
+      "part": "IEC 61169-18",
+      "connector_series": "SSMA",
+      "impedance": "50 Ω",
+      "coupling": "Screw, 10-36 UNS",
+      "frequency_in_the_part": "35 GHz",
+      "latest_edition": "2011"
+    },
+    {
+      "part": "IEC 61169-19",
+      "connector_series": "SSMB",
+      "impedance": "50 Ω",
+      "coupling": "Snap-on",
+      "frequency_in_the_part": "3 GHz",
+      "latest_edition": "2011"
+    },
+    {
+      "part": "IEC 61169-21",
+      "connector_series": "SC",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "11 GHz",
+      "latest_edition": "2022"
+    },
+    {
+      "part": "IEC 61169-23",
+      "connector_series": "3.5 mm",
+      "impedance": "50 Ω",
+      "coupling": "Screw, 1/4-36",
+      "frequency_in_the_part": "34 GHz",
+      "latest_edition": "2025"
+    },
+    {
+      "part": "IEC 61169-24",
+      "connector_series": "F",
+      "impedance": "75 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "3 GHz",
+      "latest_edition": "2019"
+    },
+    {
+      "part": "IEC 61169-26",
+      "connector_series": "TNCA",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "18 GHz",
+      "latest_edition": "2013"
+    },
+    {
+      "part": "IEC 61169-29",
+      "connector_series": "1.0/2.3",
+      "impedance": "50 Ω, for 50 Ω and 75 Ω systems",
+      "coupling": "Screw, snap-on, push-pull or slide-in versions",
+      "frequency_in_the_part": null,
+      "latest_edition": "2005"
+    },
+    {
+      "part": "IEC 61169-31",
+      "connector_series": "1.0 mm",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "110 GHz",
+      "latest_edition": "1999"
+    },
+    {
+      "part": "IEC 61169-32",
+      "connector_series": "1.85 mm",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "65 GHz",
+      "latest_edition": "1999"
+    },
+    {
+      "part": "IEC 61169-33",
+      "connector_series": "BMA",
+      "impedance": "50 Ω",
+      "coupling": "Blind-mate",
+      "frequency_in_the_part": null,
+      "latest_edition": "1996"
+    },
+    {
+      "part": "IEC 61169-35",
+      "connector_series": "2.92 mm",
+      "impedance": "50 Ω",
+      "coupling": "Screw, 1/4-36",
+      "frequency_in_the_part": "40 GHz",
+      "latest_edition": "2011"
+    },
+    {
+      "part": "IEC 61169-36",
+      "connector_series": "MCX",
+      "impedance": "50 Ω",
+      "coupling": "Snap-on",
+      "frequency_in_the_part": null,
+      "latest_edition": "1996"
+    },
+    {
+      "part": "IEC 61169-37",
+      "connector_series": "STWX8",
+      "impedance": null,
+      "coupling": "Push-pull, self-locking",
+      "frequency_in_the_part": null,
+      "latest_edition": "2007"
+    },
+    {
+      "part": "IEC 61169-38",
+      "connector_series": "TMA",
+      "impedance": "50 Ω",
+      "coupling": "Slide-in, rack and panel",
+      "frequency_in_the_part": "6 GHz",
+      "latest_edition": "2008"
+    },
+    {
+      "part": "IEC 61169-39",
+      "connector_series": "CQM",
+      "impedance": null,
+      "coupling": "Quick-lock",
+      "frequency_in_the_part": null,
+      "latest_edition": "2009"
+    },
+    {
+      "part": "IEC 61169-40",
+      "connector_series": "2.4 mm",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "50 GHz",
+      "latest_edition": "2010"
+    },
+    {
+      "part": "IEC 61169-41",
+      "connector_series": "CQA",
+      "impedance": null,
+      "coupling": "Quick-lock",
+      "frequency_in_the_part": null,
+      "latest_edition": "2011"
+    },
+    {
+      "part": "IEC 61169-42",
+      "connector_series": "CQN",
+      "impedance": "50 Ω",
+      "coupling": null,
+      "frequency_in_the_part": "11 GHz",
+      "latest_edition": "2013"
+    },
+    {
+      "part": "IEC 61169-43",
+      "connector_series": "RBMA",
+      "impedance": "50 Ω",
+      "coupling": null,
+      "frequency_in_the_part": "12.4 GHz",
+      "latest_edition": "2013"
+    },
+    {
+      "part": "IEC 61169-44",
+      "connector_series": "SMP",
+      "impedance": "50 Ω",
+      "coupling": "Push-on",
+      "frequency_in_the_part": "40 GHz",
+      "latest_edition": "2012"
+    },
+    {
+      "part": "IEC 61169-45",
+      "connector_series": "SQMA",
+      "impedance": "50 Ω",
+      "coupling": "Quick-lock",
+      "frequency_in_the_part": "18 GHz",
+      "latest_edition": "2014"
+    },
+    {
+      "part": "IEC 61169-47",
+      "connector_series": "F-Quick",
+      "impedance": "75 Ω",
+      "coupling": "Clamp",
+      "frequency_in_the_part": null,
+      "latest_edition": "2015"
+    },
+    {
+      "part": "IEC 61169-48",
+      "connector_series": "BMP",
+      "impedance": "50 Ω",
+      "coupling": "Blind-mate",
+      "frequency_in_the_part": "6 GHz",
+      "latest_edition": "2014"
+    },
+    {
+      "part": "IEC 61169-49",
+      "connector_series": "SMAA",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "27 GHz",
+      "latest_edition": "2014"
+    },
+    {
+      "part": "IEC 61169-50",
+      "connector_series": "QMA",
+      "impedance": "50 Ω",
+      "coupling": "Quick-lock",
+      "frequency_in_the_part": "6 GHz",
+      "latest_edition": "2014"
+    },
+    {
+      "part": "IEC 61169-51",
+      "connector_series": "QLI",
+      "impedance": "50 Ω",
+      "coupling": null,
+      "frequency_in_the_part": "6 GHz",
+      "latest_edition": "2015"
+    },
+    {
+      "part": "IEC 61169-52",
+      "connector_series": "MMCX",
+      "impedance": "50 Ω",
+      "coupling": "Snap-on",
+      "frequency_in_the_part": "6 GHz",
+      "latest_edition": "2015"
+    },
+    {
+      "part": "IEC 61169-53",
+      "connector_series": "S7-16",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": null,
+      "latest_edition": "2015"
+    },
+    {
+      "part": "IEC 61169-54",
+      "connector_series": "4.3-10",
+      "impedance": "50 Ω",
+      "coupling": "Screw, hand-screw or quick-lock versions",
+      "frequency_in_the_part": "6 GHz",
+      "latest_edition": "2021, amended 2026"
+    },
+    {
+      "part": "IEC 61169-58",
+      "connector_series": "SBMA",
+      "impedance": "50 Ω",
+      "coupling": "Blind-mate",
+      "frequency_in_the_part": "28 GHz",
+      "latest_edition": "2016"
+    },
+    {
+      "part": "IEC 61169-60",
+      "connector_series": "SMPM",
+      "impedance": "50 Ω",
+      "coupling": "Push-on",
+      "frequency_in_the_part": "65 GHz",
+      "latest_edition": "2021"
+    },
+    {
+      "part": "IEC 61169-61",
+      "connector_series": "Q4.1-9.5",
+      "impedance": "50 Ω",
+      "coupling": "Quick-lock",
+      "frequency_in_the_part": "8.5 GHz",
+      "latest_edition": "2020"
+    },
+    {
+      "part": "IEC 61169-63",
+      "connector_series": "75 Ω BNC",
+      "impedance": "75 Ω",
+      "coupling": "Bayonet",
+      "frequency_in_the_part": null,
+      "latest_edition": "2020"
+    },
+    {
+      "part": "IEC 61169-64",
+      "connector_series": "0.8 mm",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "145 GHz",
+      "latest_edition": "2025"
+    },
+    {
+      "part": "IEC 61169-65",
+      "connector_series": "1.35 mm",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "90 GHz",
+      "latest_edition": "2021"
+    },
+    {
+      "part": "IEC 61169-66",
+      "connector_series": "2.2-5",
+      "impedance": "50 Ω",
+      "coupling": "Quick-lock or screw",
+      "frequency_in_the_part": "6 GHz",
+      "latest_edition": "2021"
+    },
+    {
+      "part": "IEC 61169-67",
+      "connector_series": "TRL triaxial",
+      "impedance": null,
+      "coupling": "Screw",
+      "frequency_in_the_part": null,
+      "latest_edition": "2022"
+    },
+    {
+      "part": "IEC 61169-68",
+      "connector_series": "TRK triaxial",
+      "impedance": null,
+      "coupling": "Bayonet",
+      "frequency_in_the_part": null,
+      "latest_edition": "2022"
+    },
+    {
+      "part": "IEC 61169-69",
+      "connector_series": "SMP3",
+      "impedance": "50 Ω",
+      "coupling": "Push-on",
+      "frequency_in_the_part": "65 GHz",
+      "latest_edition": "2024"
+    },
+    {
+      "part": "IEC 61169-70",
+      "connector_series": "HD-BNC",
+      "impedance": "75 Ω",
+      "coupling": null,
+      "frequency_in_the_part": "18 GHz",
+      "latest_edition": "2024"
+    },
+    {
+      "part": "IEC 61169-71",
+      "connector_series": "NEX10",
+      "impedance": "50 Ω",
+      "coupling": null,
+      "frequency_in_the_part": null,
+      "latest_edition": "2022"
+    },
+    {
+      "part": "IEC 61169-74",
+      "connector_series": "HN",
+      "impedance": "50 Ω",
+      "coupling": "Screw",
+      "frequency_in_the_part": "6 GHz",
+      "latest_edition": "2025"
+    }
+  ],
+  "generic_and_test_methods": [
+    {
+      "part": "IEC 61169-1",
+      "subject": "Generic specification: general requirements and measuring methods",
+      "latest_edition": "2013"
+    },
+    {
+      "part": "IEC 61169-1-1",
+      "subject": "Blank detail specification",
+      "latest_edition": "1996"
+    },
+    {
+      "part": "IEC 61169-1-2",
+      "subject": "Insertion loss",
+      "latest_edition": "2019"
+    },
+    {
+      "part": "IEC 61169-1-3",
+      "subject": "Surge withstand of connectors with a built-in surge protector",
+      "latest_edition": "2026"
+    },
+    {
+      "part": "IEC 61169-1-4",
+      "subject": "VSWR, return loss and reflection coefficient",
+      "latest_edition": "2020"
+    },
+    {
+      "part": "IEC 61169-1-5",
+      "subject": "Rise-time degradation",
+      "latest_edition": "2022"
+    },
+    {
+      "part": "IEC 61169-1-6",
+      "subject": "RF power",
+      "latest_edition": "2022"
+    },
+    {
+      "part": "IEC TS 61169-1-7",
+      "subject": "Uncertainty of insertion loss measurement",
+      "latest_edition": "2025"
+    },
+    {
+      "part": "IEC TR 61169-1-8",
+      "subject": "VSWR of a single connector, double-connector method",
+      "latest_edition": "2025"
+    },
+    {
+      "part": "IEC 61169-1-9",
+      "subject": "Pull-out of safety-wire holes",
+      "latest_edition": "2025"
+    },
+    {
+      "part": "IEC TS 61169-1-51",
+      "subject": "Uncertainty of return loss measurement",
+      "latest_edition": "2020"
+    }
+  ]
+}
